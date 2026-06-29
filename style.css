@@ -77,7 +77,7 @@ nav li:last-child a:hover{
 .hero button{
     margin-top: 15px;
     padding:10px 20px;
-    background-color: red;
+    background-color: rgb(231, 67, 67);
     border:none;
     border-radius: 10px;
     color: aliceblue;
@@ -87,3 +87,52 @@ nav li:last-child a:hover{
     font-size: 50px;
     padding-right: 800px;
 }
+.hero button:hover{
+    background-color: #db0202;
+    
+}
+/* video section start here  */
+ .video_section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px;
+    gap:20px;
+ }
+ .video_text{
+    flex: 1;
+ }
+.video_box{
+    flex: 1;
+}
+.video_box video{
+    width:100%;
+    border-radius: 10px;
+}
+.video_text h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.video_text p{
+    font-size: 18px;
+    color: #444;
+}
+/* about section start here */
+.about_section{
+    text-align: center;
+    padding:15px;
+    background-color: #f9f9f9;
+}
+.about_section h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: rgb(231, 67, 67);
+}
+.about_section p{
+    max-width: 900px;
+    font-size: 20px;
+    color:#555;
+    line-height: 1.6;
+    margin: auto;
+}
+
