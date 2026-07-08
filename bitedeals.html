@@ -1,29 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>BiteDeals page</title>
-      <script
+    <script
       src="https://kit.fontawesome.com/6e338665a1.js"
       crossorigin="anonymous"
     ></script>
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" type="image/x-icon" href="image/bite_box.ico" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&display=swap" rel="stylesheet">
-</head>
-<body>
-     <header>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
       <nav>
         <div>
           <div class="img">
-            <img src="image/logo2.png" class="logo" alt="BiteBox Logo">
-            </div>
+            <img src="image/logo2.png" class="logo" alt="BiteBox Logo" />
+          </div>
           <ul>
-
-            <li><a href="home.html" class="active">Home </a></li>
+            <li><a href="index.html" class="active">Home </a></li>
             <li><a href="Menu.html">Menu </a></li>
             <li><a href="bitedeals.html">BiteDeals </a></li>
             <li>
@@ -40,5 +42,90 @@
         </div>
       </nav>
     </header>
-</body>
+    <section class="deals_page">
+      <div class="deal_hero">
+        <h1>BiteDeals</h1>
+        <p>Save more on your favorite meals</p>
+      </div>
+    </section>
+    <section class="combo_section">
+      <h2 class="combo_title">Todays combo offer</h2>
+      <div class="combo_container">
+        <div class="combo_card">
+          <img src="image/combo1.png" alt="" />
+          <h3>burger + fries</h3>
+          <p>perfect snakes combo</p>
+          <h4><span>₹199</span>₹199</h4>
+          <button>order now</button>
+        </div>
+
+        <div id="combo2" class="combo_card">
+          <img src="image/combo2.png" alt="" />
+          <h3>pizza wwekend</h3>
+          <p>perfect snakes combo</p>
+          <h4><span>₹199</span>₹199</h4>
+          <button>order now</button>
+        </div>
+
+        <div class="combo_card">
+          <img src="image/combo3.png" alt="" />
+          <h3>chicken crspey</h3>
+          <p>Non-veg lover offer</p>
+          <h4><span>₹199</span>₹199</h4>
+          <button>order now</button>
+        </div>
+
+        <div class="combo_card">
+          <img src="image/non_veg crispy.png" alt="" />
+          <h3>chicken sandwich crspey</h3>
+          <p>Non-veg lover offer</p>
+          <h4><span>₹199</span>₹199</h4>
+          <button>order now</button>
+        </div>
+      </div>
+    </section>
+    <!-- day wise deal -->
+
+    <h2 class="section-title">Special Day Offer</h2>
+    <div class="deal-container">
+      <div class="deals-card">
+        <h3>Friday Feast</h3>
+        <p>50% Off on Burger</p>
+        <span>Use Code: FRI50</span>
+      </div>
+
+      <div class="deals-card">
+        <h3>BURGER DAY</h3>
+        <p>50% Off on Burger</p>
+        <span>Use Code: FRI50</span>
+      </div>
+
+      <div class="deals-card">
+        <h3>GOOD TODAY OFFER</h3>
+        <p>50% Off on Burger</p>
+        <span>Use Code: FRI50</span>
+      </div>
+    </div>
+    <!-- hot deals start here -->
+    <h2 class="section-title">Hot Deals</h2>
+    <div class="deal-container">
+      <div class="deals-card red">
+        <h3>50% OFF</h3>
+        <p>On all Burger</p>
+        <span>BURGER50</span>
+      </div>
+
+      <div class="deals-card yellow">
+        <h3>FREE DEKIVERY</h3>
+        <p>On First Order</p>
+        <span>FREE50</span>
+      </div>
+
+      <div class="deals-card green">
+        <h3>FLAT ₹100 OFF</h3>
+        <p>Above ₹499</p>
+        <span>SAVE100</span>
+      </div>
+    </div>
+  </body>
 </html>

@@ -308,4 +308,181 @@ tbody tr{
 .item-qty button:hover{
     background: #cc0000;
 }
+/* signup page start from here */
+.auth_container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+    
+}
+.auth_box{
+    background:white;
+    padding: 40px;
+    border-radius: 10px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgb(0,0,0,0.4);
 
+    
+}
+.auth_box h2{
+    margin-bottom: 20px;
+}
+.auth_box input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+.auth_box input:focus{
+    border-color: #ff3a3a;
+}
+.auth_box button{
+    background: red;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.auth_box button:hover{
+    background: #eee;
+    color: red;
+}
+.auth_box p{
+    font-size: 14px;
+    margin-top: 15px;
+}
+.auth_box a{
+    text-decoration: none;
+    color: red;
+}
+.auth_box span{
+    color: red;
+}
+/* bitedeals page start here  */
+.deals_page{
+    background: #f8f8f8;
+    padding: 40px;
+
+}
+.deal_hero{
+    background: linear-gradient(135deg, rgb(0,0,0),#202020);
+    color: white ;
+    text-align: center;
+    padding: 40px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+.deal_hero h1{
+    font-size: 40px;
+
+}
+.deal_hero p{
+    font-size: 18px;
+
+}
+/* meals offer  */
+.combo_title{
+    color: #000;
+    font-size: 28px;
+    margin: 30px 0px 20px;
+}
+.combo_container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+.combo_section{
+    padding: 40px;
+    background-color: #f8f8f8;
+}
+.combo_card{
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    
+}
+.combo_card img{
+    width: 280px;
+    margin: 15px;
+    object-fit:contain;
+    height: 250px;
+}
+.combo_card h4{
+    margin: 10px 0;
+}
+.combo_card h4 span{
+    text-decoration: line-through;
+    color: gray;
+    margin-right: 10px;
+}
+.combo_card button{
+    background: red;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+
+}
+.combo_card:hover{
+    transform: translateY(-8px);
+}
+
+.deal-container{
+
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+
+}
+.deals-card{
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgb(0,0,0,0.1);
+    transition: 0.3s;
+    margin-bottom: 50px;
+    margin: 0 25px;
+
+}
+.deals-card:hover{
+    transform: translateY(-8px);
+
+}
+.deals-card h3{
+    margin-bottom: 10px;
+}
+.section-title{
+    margin: 50px;
+    font-size: 40px;
+}
+.deals-card span{
+    display:inline-block;
+    margin-top: 10px;
+    padding: 5px 10px;
+    background: black;
+    color: white;
+    border-radius: 5px;
+
+}
+.red{
+    border-top: 5px solid red;
+}
+.yellow{
+    border-top: 5px solid orange;
+}
+.green{
+    border-top: 5px solid blue;
+}
